@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rafael Abelha — Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Fontes para o título em destaque -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <!-- ===== Cabeçalho ===== -->
+  <header id="cabecalho" class="cabecalho">
+    <div class="conteiner cabecalho__conteudo">
+      <a href="#topo" class="marca" aria-label="Voltar ao topo">
+        <!-- Abelha minimalista -->
+        <svg class="marca__abelha" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="36" r="12" class="svg-corpo"></circle>
+          <ellipse cx="26" cy="24" rx="8" ry="12" class="svg-asa"></ellipse>
+          <ellipse cx="38" cy="24" rx="8" ry="12" class="svg-asa"></ellipse>
+          <circle cx="32" cy="18" r="5" class="svg-cabeca"></circle>
+          <rect x="24" y="30" width="16" height="4" class="svg-listra"></rect>
+          <rect x="24" y="38" width="16" height="4" class="svg-listra"></rect>
+        </svg>
+        <span class="marca__texto">Rafael Abelha</span>
+      </a>
+
+      <nav class="navegacao" aria-label="Navegação principal">
+        <a href="#sobre" data-scroll>Sobre</a>
+        <a href="#habilidades" data-scroll>Habilidades</a>
+        <a href="#projetos" data-scroll>Projetos</a>
+        <a href="#contato" data-scroll>Contato</a>
+      </nav>
+
+      <!-- Switch de tema -->
+      <label class="switch-tema" aria-label="Alternar modo claro/escuro">
+        <input type="checkbox" id="alternador-tema" />
+        <span class="switch-deslizante"></span>
+        <span class="switch-legenda" id="switch-legenda">Dark</span>
+      </label>
+    </div>
+  </header>
+
+  <!-- ===== Herói / topo ===== -->
+  <main id="topo">
+    <section id="hero" class="secao-hero" aria-label="Apresentação">
+      <div class="hero__fundo" aria-hidden="true"></div>
+
+      <div class="conteiner hero__conteudo">
+        <div class="hero__texto" data-revelar>
+          <h1 class="titulo-principal">
+            <span class="destaque">Rafael Abelha</span>
+          </h1>
+          <p class="subtitulo">Desenvolvedor em formação • Colmeia de ideias 🐝</p>
+          <p class="apresentacao">
+            Bem-vindo(a)! Eu sou o Rafael, um entusiasta da tecnologia e futuro desenvolvedor web.
+          </p>
+
+          <div class="hero__botoes">
+            <a href="#sobre" class="botao">Sobre mim</a>
+            <a href="#contato" class="botao botao--vazio">Fale comigo</a>
+          </div>
+        </div>
+
+        <figure class="hero__foto" data-revelar>
+          <img src="568844636_17975540735941216_1385096330882001036_n.jpg" alt="Foto de perfil do Rafael Abelha" class="foto-perfil" />
+          <figcaption class="legenda-foto"></figcaption>
+        </figure>
+      </div>
+
+      <!-- Abelhinha flutuante -->
+      <div class="abelhinha" aria-hidden="true">🐝</div>
+    </section>
+
+    <!-- ===== Sobre ===== -->
+    <section id="sobre" class="secao" aria-labelledby="titulo-sobre">
+      <div class="conteiner">
+        <header class="cabeca-secao" data-revelar>
+          <h2 id="titulo-sobre" class="titulo-secao">Sobre mim</h2>
+          <p class="descricao-secao">
+            Estudo no <strong>COTEMIG</strong> e adoro tecnologia. Curto aprender fazendo e
+            transformar ideias em soluções. Gosto de manter o código limpo, interfaces objetivas e
+            performance em dia. Estou sempre evoluindo em desenvolvimento web e ferramentas que ajudam
+            a produtividade do time. Quando não estou estudando, estou testando algo novo ou
+            organizando minha colmeia de projetos pessoais.
+          </p>
+        </header>
+      </div>
+    </section>
+
+    <!-- ===== Habilidades ===== -->
+    <section id="habilidades" class="secao secao--colmeia" aria-labelledby="titulo-habilidades">
+      <div class="conteiner">
+        <header class="cabeca-secao" data-revelar>
+          <h2 id="titulo-habilidades" class="titulo-secao">Habilidades</h2>
+        </header>
+
+        <ul class="lista-habilidades" role="list">
+          <li class="hex" data-revelar><span>C#</span></li>
+          <li class="hex" data-revelar><span>HTML &amp; CSS</span></li>
+          <li class="hex" data-revelar><span>JavaScript</span></li>
+          <li class="hex" data-revelar><span>MySQL</span></li>
+          <li class="hex" data-revelar><span>Figma</span></li>
+          <li class="hex" data-revelar><span>Linux</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Projetos ===== -->
+    <section id="projetos" class="secao" aria-labelledby="titulo-projetos">
+      <div class="conteiner">
+        <header class="cabeca-secao" data-revelar>
+          <h2 id="titulo-projetos" class="titulo-secao">Projetos</h2>
+        </header>
+
+        <div class="grade-projetos">
+          <article class="cartao-projeto" data-revelar>
+            <div class="cartao-projeto__imagem" aria-hidden="true">
+              <img src="capa-1-1920x1080.jpg" alt="Imagem de capa do projeto 1 (em breve)">
+            </div>
+            <div class="cartao-projeto__conteudo">
+              <h3 class="cartao-projeto__titulo">Projeto em breve</h3>
+              <p class="cartao-projeto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </article>
+
+          <article class="cartao-projeto" data-revelar>
+            <div class="cartao-projeto__imagem" aria-hidden="true">
+              <img src="capa-2-1920x1080.jpg" alt="Imagem de capa do projeto 2 (em breve)">
+            </div>
+            <div class="cartao-projeto__conteudo">
+              <h3 class="cartao-projeto__titulo">Projeto em breve</h3>
+              <p class="cartao-projeto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </article>
+
+          <article class="cartao-projeto" data-revelar>
+            <div class="cartao-projeto__imagem" aria-hidden="true">
+              <img src="capa-3-1920x1080.jpg" alt="Imagem de capa do projeto 3 (em breve)">
+            </div>
+            <div class="cartao-projeto__conteudo">
+              <h3 class="cartao-projeto__titulo">Projeto em breve</h3>
+              <p class="cartao-projeto__texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contato ===== -->
+    <section id="contato" class="secao" aria-labelledby="titulo-contato">
+      <div class="conteiner">
+        <header class="cabeca-secao" data-revelar>
+          <h2 id="titulo-contato" class="titulo-secao">Contato</h2>
+          <p class="descricao-secao">Fale comigo pelo formulário abaixo.</p>
+        </header>
+
+        <form id="form-contato" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required maxlength="80" />
+          </div>
+
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" inputmode="numeric" placeholder="(31) 99999-9999" required />
+
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required />
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" maxlength="500" placeholder="Escreva sua mensagem..." required></textarea>
+          </div>
+
+          <div class="acoes-formulario">
+            <button type="submit" class="botao">Enviar</button>
+          </div>
+
+         
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  
+  <script src="script.js"></script>
+</body>
+</html>
